@@ -1,1 +1,1 @@
-Welcome to the Mote3D_toolbox wiki!
+Welcome to the Mote3D wiki!
