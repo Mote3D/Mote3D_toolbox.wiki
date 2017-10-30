@@ -1,5 +1,3 @@
-This example demonstrates the estimation of the effective thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de) by virtual material testing.
+This example illustrates the application of virtual material testing to the identification of the effective thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de).
 
-A generic model of the rf aerogel microstructure with 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox) and discretized using voxel elements. The microstructure model was then subjected to an uncoupled steady-state heat transfer analysis under periodic boundary conditions. 
-
-The bulk thermal conductivity of resorcinol-formaldehyde resin was  
+A generic model of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was discretized using voxel elements. An uncoupled steady-state heat transfer analysis with periodic boundary conditions was then performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
