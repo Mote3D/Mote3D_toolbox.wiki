@@ -1,3 +1,15 @@
-This example illustrates the application of virtual material testing to the identification of the effective thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de).
+This example illustrates the identification of the effective thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de) by virtual material testing.
 
-A generic model of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was discretized using voxel elements. An uncoupled steady-state heat transfer analysis with periodic boundary conditions was then performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
+#### Problem statement:
+The steady-state heat equilibrium for a model domain without internal heat source reads
+
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Cj%7D%3D0.)
+
+The constitutive relation 
+
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D)
+
+ under a temperature gradient ![](http://latex.codecogs.com/gif.latex?%5CDelta%20T)
+
+A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was then discretized using voxel elements. An uncoupled steady-state heat transfer analysis with periodic boundary conditions was performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
+
