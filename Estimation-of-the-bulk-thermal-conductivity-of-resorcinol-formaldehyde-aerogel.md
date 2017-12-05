@@ -1,9 +1,9 @@
-This example illustrates the identification of the effective thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de) by virtual material testing.
+This example illustrates the identification of the effective bulk thermal conductivity of a resorcinol-formaldehyde (rf) aerogel developed at [DLR](http://www.dlr.de) by virtual material testing.
 
 #### Problem statement:
-The steady-state heat equilibrium for a model domain without internal heat source reads
+Considering a model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, the steady-state heat equilibrium is
 
-![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Cj%7D%3D0.)
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Ci%7D%3D0.)
 
 The constitutive relation 
 
