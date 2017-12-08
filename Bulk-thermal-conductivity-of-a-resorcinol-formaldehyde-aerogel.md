@@ -7,7 +7,7 @@ Considering the above model domain ![](http://latex.codecogs.com/gif.latex?%5COm
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Ci%7D%3D0.)
 
-The constitutive euqation relating  
+According to Fourier's law, the constitutive equation relating heat flux    
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D)
 
