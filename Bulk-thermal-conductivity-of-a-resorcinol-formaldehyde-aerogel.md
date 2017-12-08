@@ -21,7 +21,7 @@ A generic model domain of the rf aerogel microstructure with 1 mm edge length an
 was performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
 
 #### Results:
-
+![results](https://user-images.githubusercontent.com/25745639/33772463-01de2668-dc35-11e7-9ab0-01614540a6c2.jpg)
 
  under a temperature gradient ![](http://latex.codecogs.com/gif.latex?%5CDelta%20T)
 
