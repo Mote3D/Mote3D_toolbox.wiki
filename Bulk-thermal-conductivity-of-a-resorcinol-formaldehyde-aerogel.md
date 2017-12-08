@@ -1,4 +1,4 @@
-This example illustrates how to estimate the effective bulk thermal conductivity of a resorcinol formaldehyde (rf) aerogel by virtual material testing. Due to its very low density and thermal conductivity, this rf aerogel developed at [DLR](http://www.dlr.de/wf/en/desktopdefault.aspx/tabid-9788/16788_read-40746/) is well suited for insulation purposes.
+This example illustrates how to estimate the effective bulk thermal conductivity of a resorcinol formaldehyde (rf) aerogel by virtual material testing. Due to its very low density and thermal conductivity, this rf aerogel developed at [DLR](http://www.dlr.de) is well suited for insulation purposes.
 
 #### Problem statement:
 ![model domain](https://user-images.githubusercontent.com/25745639/33768381-15d0bec4-dc26-11e7-9cc2-10e05731e6ee.jpg)
