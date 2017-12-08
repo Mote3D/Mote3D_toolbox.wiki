@@ -9,8 +9,11 @@ Considering the above model domain ![](http://latex.codecogs.com/gif.latex?%5COm
 
 According to Fourier's law, the constitutive equation relating heat flux and temperature gradient is given by
 
-![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D)
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D).
 
+To determine the effective thermal conductivity,  
+
+with the 
  under a temperature gradient ![](http://latex.codecogs.com/gif.latex?%5CDelta%20T)
 
 A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was then discretized using voxel elements. An uncoupled steady-state heat transfer analysis with periodic boundary conditions was performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
