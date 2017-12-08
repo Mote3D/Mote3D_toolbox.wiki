@@ -1,9 +1,9 @@
 This example illustrates how to estimate the effective bulk thermal conductivity of a resorcinol-formaldehyde (rf) aerogel by virtual material testing. Due to its very low density and thermal conductivity, this rf aerogel developed at [DLR](http://www.dlr.de) is well suited for insulation purposes.
 
 #### Problem statement:
-![model domain](https://user-images.githubusercontent.com/25745639/33768127-1a21b024-dc25-11e7-9318-e01d5f36517e.jpg)
+https://user-images.githubusercontent.com/25745639/33768381-15d0bec4-dc26-11e7-9cc2-10e05731e6ee.jpg
 
-Considering a model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, the steady-state heat equilibrium is
+Considering the above model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, the steady-state heat equilibrium is
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Ci%7D%3D0.)
 
