@@ -23,8 +23,9 @@ The microstructure model was then discretized using voxel elements. Three uncoup
 were performed to estimate the effective thermal conductivity of the microstructure model in each spatial direction, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
 
 #### Results:
-From the results of the finite element heat transfer analyses, the effective heat fluxes across the boundary ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cpartial%20%5COmega) in each of the three spatial directions were   
+From the results of the finite element heat transfer analyses, the effective heat fluxes across the boundary ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cpartial%20%5COmega) in each of the three spatial directions were found by volume averaging
 
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7Bq%7D_%7Bi%7D%20%3D%20%5Cfrac%7B1%7D%7BA_%7B%5COmega%7D%7D%20%5Cint_%7B%5Cpartial%20%5COmega%7D%20%7Bq%7D_%7Bi%7D%28%7Bx%7D_%7Bi%7D%29%5C%2C%20%5Ctextrm%7Bd%7D%7BA%7D_%7B%5COmega%7D)
 
 
 ![results](https://user-images.githubusercontent.com/25745639/33772463-01de2668-dc35-11e7-9ab0-01614540a6c2.jpg)
