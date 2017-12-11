@@ -40,3 +40,5 @@ With the resulting effective heat fluxes and the known temperature gradient, the
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Clambda%7D_%7B33%7D%20%3D%200.0045%5C%2C%20%5Cmathrm%7BWm%5E%7B-1%7DK%5E%7B-1%7D%7D.)
 
 The variations in the effective thermal conductivities are attributed to the limited size of the microstructure model.
+
+#### References:
