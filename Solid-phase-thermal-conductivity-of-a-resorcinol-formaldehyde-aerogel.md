@@ -16,13 +16,17 @@ A generic model domain of the rf aerogel microstructure with 1 mm edge length an
 
 ![model](https://user-images.githubusercontent.com/25745639/33771846-dba8b3ac-dc32-11e7-88db-41e6b4f3f384.jpg)
 
-The microstructure model was then discretized using voxel elements. An uncoupled steady-state finite element heat transfer analysis with an imposed temperature gradient of ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5CDelta%20T%20%3D) 100 K and periodic boundary conditions
+The microstructure model was then discretized using voxel elements. Three uncoupled steady-state finite element heat transfer analyses using an imposed temperature gradient of ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5CDelta%20T%20%3D) 100 K and periodic boundary conditions
 
 ![](http://latex.codecogs.com/gif.latex?T%28%7Bx_%7Bi%7D%7D%5E%7B&plus;%7D%29%20%3D%20T%28%7Bx_%7Bi%7D%7D%5E%7B-%7D%29%20&plus;%20%5CDelta%20T)
 
-was performed to estimate the effective thermal conductivity of the microstructure model, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
+were performed to estimate the effective thermal conductivity of the microstructure model in each spatial direction, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
 
 #### Results:
+From the results of the finite element heat transfer analyses, the effective heat fluxes across the boundary ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cpartial%20%5COmega) in each of the three spatial directions were   
+
+
+
 ![results](https://user-images.githubusercontent.com/25745639/33772463-01de2668-dc35-11e7-9ab0-01614540a6c2.jpg)
 
  under a temperature gradient ![](http://latex.codecogs.com/gif.latex?%5CDelta%20T)
