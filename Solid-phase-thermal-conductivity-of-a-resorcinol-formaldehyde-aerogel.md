@@ -1,7 +1,7 @@
 This example illustrates how to estimate the effective solid phase thermal conductivity of a resorcinol formaldehyde (rf) aerogel by virtual material testing. Due to its very low density and thermal conductivity, this rf aerogel developed at [DLR](http://www.dlr.de) is well suited for insulation purposes.
 
 #### Problem statement:
-![model domain](https://user-images.githubusercontent.com/25745639/33768381-15d0bec4-dc26-11e7-9cc2-10e05731e6ee.jpg)
+![model domain](https://user-images.githubusercontent.com/25745639/33833582-5c28d5f8-de80-11e7-9f34-9a5beea5fafc.jpg)
 
 Considering the above model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, the steady-state heat equilibrium reads
 
