@@ -12,7 +12,7 @@ According to Fourier's law, the constitutive equation relating heat flux and tem
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D).
 
 #### Virtual testing:
-A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox).
+A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox) (see below).
 
 ![model](https://user-images.githubusercontent.com/25745639/33771846-dba8b3ac-dc32-11e7-88db-41e6b4f3f384.jpg)
 
