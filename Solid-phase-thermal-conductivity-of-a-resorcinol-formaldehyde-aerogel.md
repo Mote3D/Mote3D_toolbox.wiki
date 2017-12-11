@@ -14,7 +14,7 @@ According to Fourier's law, the constitutive equation relating heat flux and tem
 #### Virtual testing:
 ![model](https://user-images.githubusercontent.com/25745639/33771846-dba8b3ac-dc32-11e7-88db-41e6b4f3f384.jpg)
 
-A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was then discretized using voxel elements. An uncoupled steady-state finite element heat transfer analysis with periodic boundary conditions
+A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was then discretized using voxel elements. An uncoupled steady-state finite element heat transfer analysis with an imposed temperature gradient of 100 K and periodic boundary conditions
 
 ![](http://latex.codecogs.com/gif.latex?T%28%7Bx_%7Bi%7D%7D%5E%7B&plus;%7D%29%20%3D%20T%28%7Bx_%7Bi%7D%7D%5E%7B-%7D%29%20&plus;%20%5CDelta%20T)
 
