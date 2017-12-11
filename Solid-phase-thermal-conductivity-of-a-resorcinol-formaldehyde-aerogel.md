@@ -1,20 +1,22 @@
 This example illustrates how to estimate the effective solid phase thermal conductivity of a resorcinol formaldehyde (rf) aerogel by virtual material testing. Due to its very low density and thermal conductivity, this rf aerogel developed at [DLR](http://www.dlr.de) is well suited for insulation purposes.
 
 #### Problem statement:
-![model domain](https://user-images.githubusercontent.com/25745639/33833582-5c28d5f8-de80-11e7-9f34-9a5beea5fafc.jpg)
-
-Considering the above model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, the steady-state heat equilibrium reads
+Considering a model domain ![](http://latex.codecogs.com/gif.latex?%5COmega) without internal heat source, as shown below, the steady-state heat equilibrium reads
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2Ci%2Ci%7D%3D0.)
+
+![model domain](https://user-images.githubusercontent.com/25745639/33833582-5c28d5f8-de80-11e7-9f34-9a5beea5fafc.jpg)
 
 According to Fourier's law, the constitutive equation relating heat flux and temperature gradient is given by
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Cmathit%7Bq%7D%7D_%7B%5C%2C%20i%7D%20%3D%20-%5Cbar%7B%5Clambda%7D_%7B%5C%2C%20ij%7D%20%5Cfrac%7B%5Cpartial%20T%7D%7B%5Cpartial%20x_%7B%5C%2C%20j%7D%7D).
 
 #### Virtual testing:
+A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox).
+
 ![model](https://user-images.githubusercontent.com/25745639/33771846-dba8b3ac-dc32-11e7-88db-41e6b4f3f384.jpg)
 
-A generic model domain of the rf aerogel microstructure with 1 mm edge length and 60% porosity was generated using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox). The microstructure model was then discretized using voxel elements. An uncoupled steady-state finite element heat transfer analysis with an imposed temperature gradient of ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5CDelta%20T%20%3D) 100 K and periodic boundary conditions
+The microstructure model was then discretized using voxel elements. An uncoupled steady-state finite element heat transfer analysis with an imposed temperature gradient of ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5CDelta%20T%20%3D) 100 K and periodic boundary conditions
 
 ![](http://latex.codecogs.com/gif.latex?T%28%7Bx_%7Bi%7D%7D%5E%7B&plus;%7D%29%20%3D%20T%28%7Bx_%7Bi%7D%7D%5E%7B-%7D%29%20&plus;%20%5CDelta%20T)
 
