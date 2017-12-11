@@ -20,15 +20,22 @@ The microstructure model was then discretized using voxel elements. Three uncoup
 
 ![](http://latex.codecogs.com/gif.latex?T%28%7Bx_%7Bi%7D%7D%5E%7B&plus;%7D%29%20%3D%20T%28%7Bx_%7Bi%7D%7D%5E%7B-%7D%29%20&plus;%20%5CDelta%20T)
 
-were performed to estimate the effective thermal conductivity of the microstructure model in each spatial direction, assuming a bulk thermal conductivity of 0.5 W/(mK) for rf resin.
+were performed to estimate the effective thermal conductivity of the microstructure model in each spatial direction, assuming a bulk thermal conductivity of 0.5 Wm<sup>-1</sup>K<sup>-1</sup> for rf resin.
 
 #### Results:
-From the results of the finite element heat transfer analyses, which are shown below, the effective heat fluxes across the boundary ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cpartial%20%5COmega) in each of the three spatial directions were found by volume averaging
+From the results of the finite element heat transfer analyses, which are shown below, the effective heat fluxes across the boundary ![](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cpartial%20%5COmega) in each of the three spatial directions were determined by volume averaging
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7Bq%7D_%7Bi%7D%20%3D%20%5Cfrac%7B1%7D%7BA_%7B%5COmega%7D%7D%20%5Cint_%7B%5Cpartial%20%5COmega%7D%20%7Bq%7D_%7Bi%7D%28%7Bx%7D_%7Bi%7D%29%5C%2C%20%5Ctextrm%7Bd%7D%7BA%7D_%7B%5COmega%7D.)
+
+With the resulting effective heat fluxes and the known temperature gradient, the direction-dependent effective thermal conductivities were found to be
+
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Clambda%7D_%7B11%7D%20%3D%200.012%5C%2C%20%5Cmathrm%7BWm%5E%7B-1%7DK%5E%7B-1%7D%7D%2C)
+
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Clambda%7D_%7B22%7D%20%3D%200.0074%5C%2C%20%5Cmathrm%7BWm%5E%7B-1%7DK%5E%7B-1%7D%7D%5C%2C%20%5Cmathrm%7Band%7D)
+
+![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Clambda%7D_%7B33%7D%20%3D%200.0045%5C%2C%20%5Cmathrm%7BWm%5E%7B-1%7DK%5E%7B-1%7D%7D.)
 
 
 ![results](https://user-images.githubusercontent.com/25745639/33772463-01de2668-dc35-11e7-9ab0-01614540a6c2.jpg)
 
- under a temperature gradient ![](http://latex.codecogs.com/gif.latex?%5CDelta%20T)
 
