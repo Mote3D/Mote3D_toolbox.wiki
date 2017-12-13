@@ -39,4 +39,7 @@ With the resulting effective heat fluxes and the known temperature gradient, the
 
 ![](http://latex.codecogs.com/gif.latex?%5Cbar%7B%5Clambda%7D_%7B33%7D%20%3D%200.0045%5C%2C%20%5Cmathrm%7BWm%5E%7B-1%7DK%5E%7B-1%7D%7D.)
 
-The variations in the effective thermal conductivities are attributed to the limited size of the microstructure model.
+The variations in the effective thermal conductivities are attributed to the limited size of the microstructure model. For comparison, the solid phase thermal conductivity of a rf aerogel with approximately 83% porosity reported in literature is 0.007 Wm<sup>-1</sup>K<sup>-1</sup> at room temperature [1].
+
+#### References:
+[1] K. E. Wilkes, R. B. Dinwiddie and R. S. Graves (Eds.), _Thermal Conductivity 23_, Technomic Publishing, 1996.
