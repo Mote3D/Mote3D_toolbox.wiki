@@ -5,4 +5,4 @@
 
 
 #### [Hints and tips]()
-* [**Reading particle diameter distribution from text file**](https://github.com/Mote3D/Mote3D_toolbox/wiki/Reading-particle-diameter-distribution-from-text-file)
+* [**Reading a particle diameter distribution from a text file**](https://github.com/Mote3D/Mote3D_toolbox/wiki/Reading-a-particle-diameter-distribution-from-a-text-file)
