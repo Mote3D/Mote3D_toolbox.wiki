@@ -3,5 +3,7 @@ By default, Mote3D generates a list of normally distributed particle diameters b
 However, it is alternatively possible to read a list of particle diameters from a text file and use these diameters during microstructure generation. This is particularly useful if particle diameters were obtained by actual diameter measurements or laser diffraction analyses.
 
 In order to correctly read particle diameters from a text file in Mote3D, some formatting rules have to be followed.
+
+### Example:
      
 
