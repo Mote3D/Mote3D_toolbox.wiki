@@ -1,1 +1,1 @@
-text
+By default, Mote3D generates a list of normally distributed particle diameters based on mean and standard deviation entered during input parameter specification. However,    
