@@ -1,1 +1,4 @@
-By default, Mote3D generates a list of normally distributed particle diameters based on mean and standard deviation entered during input parameter specification. However,    
+By default, Mote3D generates a list of normally distributed particle diameters based on mean and standard deviation entered during input parameter specification. 
+
+However, it is alternatively possible to read a list of particle diameters from a text file and use these diameters during microstructure generation. This is particularly useful if particle diameters were obtained by actual diameter measurements or laser diffraction analyses.
+ 
