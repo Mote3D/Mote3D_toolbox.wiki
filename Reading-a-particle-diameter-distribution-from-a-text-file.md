@@ -5,4 +5,4 @@ However, it is alternatively possible to read a list of particle diameters from 
 In order to correctly read particle diameters from a text file in Mote3D, some formatting rules have to be followed.
 
 #### Example:
-Let's say we have a list of 10 particle diameters ranging from 1.1 mm to 2.4 mm measured using digital image analysis. To use these diameters for microstructure generation in Mote3D, they have to be arranged row-wise in a text file, without delimiters. The correct formatting of this exemplary text file 'filename.txt' is shown below.    
+Let's say we have a list of 10 particle diameters ranging from 1.1 mm to 2.4 mm measured using digital image analysis. To use these diameters for microstructure generation in Mote3D, they have to be arranged row-wise in a text file, without delimiters. The correct formatting of the exemplary text file 'filename.txt' is shown below.    
