@@ -4,6 +4,6 @@ However, it is alternatively possible to read a list of particle diameters from 
 
 In order to correctly read particle diameters from a text file in Mote3D, some formatting rules have to be followed.
 
-### Example:
+#### Example:
      
 
