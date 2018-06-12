@@ -6,5 +6,4 @@ To study the penetration characteristics of binder materials with different visc
 #### Results:
 The velocity flow fields computed for binder materials with two different viscosities are plotted below.
 
-![results](https://user-images.githubusercontent.com/25745639/41291913-789ef9e2-6e40-11e8-97ee-1f7f6caac3e6.jpg)
-
+![binderflow](https://user-images.githubusercontent.com/25745639/41291913-789ef9e2-6e40-11e8-97ee-1f7f6caac3e6.jpg)
