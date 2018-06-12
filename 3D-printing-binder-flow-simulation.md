@@ -4,6 +4,6 @@ Inkjet 3D printing ("binder jetting") is a manufacturing technology used to crea
 To study the penetration characteristics of binder materials with different viscosities, a computational fluid dynamics model was created. The powder bed section was modelled using [Mote3D](https://github.com/Mote3D/Mote3D_toolbox), assuming a mean powder particle diameter of 20 &mu;m and periodic boundary conditions.
 
 #### Results:
-The velocity flow fields computed for binder materials with two different viscosities are plotted below.
+The velocity flow fields computed for two binder materials with different viscosities are plotted below.
 
 ![binderflow](https://user-images.githubusercontent.com/25745639/41291913-789ef9e2-6e40-11e8-97ee-1f7f6caac3e6.jpg)
