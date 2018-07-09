@@ -3,4 +3,3 @@ Thermal conditions such as ambient temperature and internal heat generation infl
 #### Modelling:
 
 
-&mdash;
