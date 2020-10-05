@@ -7,4 +7,4 @@
 
 #### [Tips](https://github.com/Mote3D/Mote3D_toolbox/wiki/Reading-a-particle-diameter-distribution-from-a-text-file)
 * [**Reading a particle diameter distribution from a text file**](https://github.com/Mote3D/Mote3D_toolbox/wiki/Reading-a-particle-diameter-distribution-from-a-text-file)
-* [**Particle‐reinforced composite modelling**](https://github.com/Mote3D/Mote3D_toolbox/wiki/Particle-reinforced-composite-modelling)
+* [**Particle‐reinforced composite modelling**](https://github.com/Mote3D/Mote3D_toolbox/wiki/Particle%E2%80%90reinforced-composite-modelling)
