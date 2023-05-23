@@ -42,6 +42,6 @@ With the resulting effective heat fluxes and the known temperature gradient, the
 The variations in the effective thermal conductivities are attributed to the limited size of the microstructure model. For comparison, the solid phase thermal conductivity of a rf aerogel with approximately 83% porosity reported in literature is 0.007 Wm<sup>-1</sup>K<sup>-1</sup> at room temperature [3].
 
 #### References:
-[1] J. Laskowski, B. Milow and L. Ratke, _Novel stiff aerogel-aerogel composites for thermal insulation applications_, ICCM20, 2015.<br>
+[1] J. Laskowski, B. Milow and L. Ratke, _Novel stiff aerogel-aerogel composites for thermal insulation applications_, 20th International Conference on Composite Materials, 2015.<br>
 [2] H. Richter, _Mote3D: an open-source toolbox for modelling periodic random particulate microstructures_, Modelling Simul. Mater. Sci. Eng. 25 (3), 2017.<br>
 [3] K. E. Wilkes, R. B. Dinwiddie and R. S. Graves (Eds.), _Thermal Conductivity 23_, Technomic Publishing, 1996.
