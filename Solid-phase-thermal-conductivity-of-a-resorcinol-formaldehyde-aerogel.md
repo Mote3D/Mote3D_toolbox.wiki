@@ -43,4 +43,5 @@ The variations in the effective thermal conductivities are attributed to the lim
 
 #### References:
 [1] H. Richter, _Mote3D: an open-source toolbox for modelling periodic random particulate microstructures_, Modelling Simul. Mater. Sci. Eng. 25 (3), 2017.
+
 [2] K. E. Wilkes, R. B. Dinwiddie and R. S. Graves (Eds.), _Thermal Conductivity 23_, Technomic Publishing, 1996.
