@@ -1,1 +1,1 @@
-&copy; [H. Richter ](mailto:mote3d@quantentunnel.de?subject=[GitHub]%20Mote3D%20toolbox%20question)
+&copy; [H. Richter ](mailto:mote3d@quantentunnel.de?subject=[GitHub]%20Mote3D%20toolbox)
